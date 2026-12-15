@@ -1,8 +1,8 @@
 {
     "target": {
         "name": "codal-microbit-v2",
-        "url": "https://github.com/lancaster-university/codal-microbit-v2",
-        "branch": "v0.2.67",
+        "url": "https://github.com/devices-lab/codal-microbit-v2",
+        "branch": "micropython-jacdac",
         "type": "git",
         "test_ignore": true
     } ,
@@ -14,7 +14,9 @@
         "MICROBIT_BLE_SECURITY_MODE": 2,
         "MICROBIT_BLE_UTILITY_SERVICE_PAIRING": 1,
         "MICROBIT_USB_SERIAL_WAKE": 1,
-        "LEVEL_DETECTOR_SPL_8BIT_000_POINT": 52.0 
+        "LEVEL_DETECTOR_SPL_8BIT_000_POINT": 52.0,
+        "JACDAC_ENABLED": 1,
+        "JACDAC_USB_BRIDGE": 0
     },
     "application": "../../src/codal_app",
     "output_folder": "../../src/build"

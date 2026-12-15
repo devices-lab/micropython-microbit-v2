@@ -88,6 +88,7 @@ SRC_C += \
 	microbitfs.c \
 	modantigravity.c \
 	modaudio.c \
+	modjacdac.c \
 	modlog.c \
 	modlove.c \
 	modmachine.c \

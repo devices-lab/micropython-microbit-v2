@@ -42,6 +42,7 @@
 #define MODE_I2C 9
 #define MODE_SPI 10
 #define MODE_WRITE_ANALOG 11
+#define MODE_JACDAC 12
 
 #define microbit_pin_mode_unused        (&microbit_pinmodes[MODE_UNUSED])
 #define microbit_pin_mode_write_analog  (&microbit_pinmodes[MODE_WRITE_ANALOG])
@@ -54,6 +55,7 @@
 #define microbit_pin_mode_touch         (&microbit_pinmodes[MODE_TOUCH])
 #define microbit_pin_mode_i2c           (&microbit_pinmodes[MODE_I2C])
 #define microbit_pin_mode_spi           (&microbit_pinmodes[MODE_SPI])
+#define microbit_pin_mode_jacdac        (&microbit_pinmodes[MODE_JACDAC])
 
 #define microbit_pin_default_audio_obj (microbit_p0_obj)
 
@@ -234,6 +236,8 @@ void pinmode_error(const microbit_pin_obj_t *pin);
 void microbit_pin_audio_speaker_enable(bool enable);
 void microbit_pin_audio_select(mp_const_obj_t select, const microbit_pinmode_t *pinmode);
 void microbit_pin_audio_free(void);
+
+void microbit_jacdac_deinit(void);
 
 MP_DECLARE_CONST_FUN_OBJ_0(microbit_reset_obj);
 

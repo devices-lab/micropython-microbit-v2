@@ -113,5 +113,6 @@ const microbit_pinmode_t microbit_pinmodes[] = {
     [MODE_AUDIO_PLAY]    = { MP_QSTR_audio, audio_music_release },
     [MODE_TOUCH]         = { MP_QSTR_touch, noop },
     [MODE_I2C]           = { MP_QSTR_i2c, pinmode_error },
-    [MODE_SPI]           = { MP_QSTR_spi, pinmode_error }
+    [MODE_SPI]           = { MP_QSTR_spi, pinmode_error },
+    [MODE_JACDAC]        = { MP_QSTR_jacdac, pinmode_error },
 };

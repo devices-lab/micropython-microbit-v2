@@ -193,6 +193,14 @@ void microbit_hal_audio_speech_init(uint32_t sample_rate);
 void microbit_hal_audio_speech_write_data(const uint8_t *buf, size_t num_samples);
 void microbit_hal_audio_speech_ready_callback(void);
 
+void microbit_hal_jacdac_init(void);
+void *microbit_hal_jacdac_role_alloc(const char *name, uint32_t service_class);
+void microbit_hal_jacdac_role_free_all(void);
+bool microbit_hal_jacdac_is_connected(void *role);
+const uint8_t *microbit_hal_jacdac_read(void *role, int reg, int refresh_ms, size_t *len);
+int microbit_hal_jacdac_command(void *role, int cmd, const uint8_t *data, size_t len);
+void microbit_hal_jacdac_event_callback(void *role, int code);
+
 #ifdef __cplusplus
 }
 #endif

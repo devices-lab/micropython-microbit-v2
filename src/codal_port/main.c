@@ -91,6 +91,7 @@ void mp_main(void) {
 
         mp_printf(MP_PYTHON_PRINTER, "MPY: soft reboot\n");
         microbit_soft_timer_deinit();
+        microbit_jacdac_deinit();
         gc_sweep_all();
         mp_deinit();
     }
